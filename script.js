@@ -1,0 +1,1 @@
+function count() { var t = document.getElementById('text').value; var unique = {}; for (var i = 0; i < t.length; i++) { var c = t[i]; unique[c] = (unique[c] || 0) + 1; } var r = ''; for (var c in unique) r += c + ': ' + unique[c] + ', '; document.getElementById('result').textContent = r.slice(0, -2); }

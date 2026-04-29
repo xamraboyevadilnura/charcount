@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #4facfe, #00f2fe); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.charc { background: #fff; padding: 40px; border-radius: 20px; width: 350px; text-align: center; }
+.charc h1 { color: #00f2fe; margin-bottom: 20px; }
+.charc input { width: 100%; padding: 15px; border: 2px solid #ddd; border-radius: 10px; margin-bottom: 15px; }
+.charc button { width: 100%; padding: 15px; background: #00f2fe; color: #fff; border: none; border-radius: 10px; cursor: pointer; }
+#result { font-size: 28px; font-weight: bold; margin-top: 20px; }
